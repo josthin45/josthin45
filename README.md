@@ -56,15 +56,15 @@ Soy estudiante de **Ingeniería de Software** 🧑‍💻, apasionado por el des
 
 ## 🏆 Logros y contribuciones
 
-- **Contribuciones totales:** 51 (desde agosto 2020)
-- **Racha actual:** 1 día 🔥
-- **Racha más larga:** 2 días (dic 2025) – ¡pronto la superaré! 💪
+- **Contribuciones totales:** 10 (desde agosto 2025)
+- **Racha actual:** 10 día 🔥
+- **Racha más larga:** 30 días (dic 2025)
 
 ---
 
 ## 📌 Proyectos Destacados
 
-*(Próximamente agregaré mis proyectos más interesantes)*
+*Aplicacion Mobil(APK) "NutriApp*
 
 Mientras tanto, puedes ver mis repositorios públicos en [mi perfil de GitHub](https://github.com/josthin45).
 
